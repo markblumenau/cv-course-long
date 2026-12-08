@@ -4,11 +4,14 @@
 
 ## Материалы
 
-| № | Тема | Лекция | Семинар |
-|---|---|---|---|
-| 1 | Как камера получает изображение | [PDF](Lectures/01_Камера_и_изображение.pdf) | [Изображение и цвет](Seminars/01_Изображение_и_цвет.ipynb), [Калибровка камеры](Seminars/01a_Калибровка_камеры.ipynb) |
-| 2 | Фильтры, границы и особые точки | [PDF](Lectures/02_Классическое_CV.pdf) | [Фильтры, границы и морфология](Seminars/02_Фильтры_границы_морфология.ipynb), [Особые точки и гомография](Seminars/02a_Признаки_и_гомография.ipynb) |
-| 3 | PyTorch и обучение | [PDF](Lectures/03_PyTorch_и_обучение.pdf) | |
+| № | Тема | Лекция | Семинары | Анимации |
+|---|---|---|---|---|
+| 1 | Как камера получает изображение | [PDF](Lectures/01_Камера_и_изображение.pdf) | [Изображение и цвет](Seminars/01_Изображение_и_цвет.ipynb), [Калибровка камеры](Seminars/01a_Калибровка_камеры.ipynb) | [Rolling shutter](Lectures/gifs/01_Камера_и_изображение_слайд_24_1.gif) |
+| 2 | Фильтры, границы и особые точки | [PDF](Lectures/02_Классическое_CV.pdf) | [Фильтры, границы и морфология](Seminars/02_Фильтры_границы_морфология.ipynb), [Особые точки и гомография](Seminars/02a_Признаки_и_гомография.ipynb) | [Свёртка](Lectures/gifs/no_padding_no_strides.gif), [Преобразование Хафа](Lectures/gifs/hough_transform.gif), [Голосование Хафа](Lectures/gifs/02_Классическое_CV_image42.gif) |
+| 3 | PyTorch и обучение | [PDF](Lectures/03_PyTorch_и_обучение.pdf) | [PyTorch и обучение MLP](Seminars/03_PyTorch_и_обучение_MLP.ipynb), [Autograd и оптимизация](Seminars/03a_Autograd_и_оптимизация.ipynb) | Оптимизаторы на [поверхности](Lectures/gifs/cs_opt1.gif) и [линиях уровня](Lectures/gifs/cs_opt2.gif) |
+| 4 | Свёртки | [PDF](Lectures/04_Свёртки.pdf) | [Свёртки и обучение CNN](Seminars/04_Свёртки_и_обучение_CNN.ipynb), [Что видит CNN](Seminars/04a_Что_видит_CNN.ipynb) | [Свёртка RGB](Lectures/gifs/conv2d_rgb.gif), [Шаг без дополнения](Lectures/gifs/no_padding_strides.gif), [Дополнение при шаге 1](Lectures/gifs/same_padding_no_strides.gif), [Дополнение и шаг](Lectures/gifs/conv_pad_stride.gif), [Дилатация](Lectures/gifs/conv_dilation.gif) |
+| 5 | Архитектуры и перенос | [PDF](Lectures/05_Архитектуры_и_перенос.pdf) | [ResNet и перенос](Seminars/05_ResNet_и_перенос.ipynb), [Аугментации и устойчивость](Seminars/05a_Аугментации_и_устойчивость.ipynb) | |
+| 6 | Данные и измерение качества | [PDF](Lectures/06_Метрики_и_представления.pdf) | [Разбиения и метрики](Seminars/06_Разбиения_и_метрики.ipynb) | |
 
 Материалы будут добавляться по ходу курса.
 
