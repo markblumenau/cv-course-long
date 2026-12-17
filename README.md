@@ -11,7 +11,8 @@
 | 3 | PyTorch и обучение | [PDF](Lectures/03_PyTorch_и_обучение.pdf) | [PyTorch и обучение MLP](Seminars/03_PyTorch_и_обучение_MLP.ipynb), [Autograd и оптимизация](Seminars/03a_Autograd_и_оптимизация.ipynb) | Оптимизаторы на [поверхности](Lectures/gifs/cs_opt1.gif) и [линиях уровня](Lectures/gifs/cs_opt2.gif) |
 | 4 | Свёртки | [PDF](Lectures/04_Свёртки.pdf) | [Свёртки и обучение CNN](Seminars/04_Свёртки_и_обучение_CNN.ipynb), [Что видит CNN](Seminars/04a_Что_видит_CNN.ipynb) | [Свёртка RGB](Lectures/gifs/conv2d_rgb.gif), [Шаг без дополнения](Lectures/gifs/no_padding_strides.gif), [Дополнение при шаге 1](Lectures/gifs/same_padding_no_strides.gif), [Дополнение и шаг](Lectures/gifs/conv_pad_stride.gif), [Дилатация](Lectures/gifs/conv_dilation.gif) |
 | 5 | Архитектуры и перенос | [PDF](Lectures/05_Архитектуры_и_перенос.pdf) | [ResNet и перенос](Seminars/05_ResNet_и_перенос.ipynb), [Аугментации и устойчивость](Seminars/05a_Аугментации_и_устойчивость.ipynb) | |
-| 6 | Данные и измерение качества | [PDF](Lectures/06_Метрики_и_представления.pdf) | [Разбиения и метрики](Seminars/06_Разбиения_и_метрики.ipynb) | |
+| 6 | Данные и измерение качества | [PDF](Lectures/06_Метрики_и_представления.pdf) | [Разбиения и метрики](Seminars/06_Разбиения_и_метрики.ipynb), [Эмбеддинги и поиск](Seminars/06a_Эмбеддинги_и_поиск.ipynb) | |
+| 7 | Основы детекции | [PDF](Lectures/07_Основы_детекции.pdf) | [Рамки и метрики](Seminars/07_Детекция_рамки_и_метрики.ipynb), [Данные и разметка для детекции](Seminars/07a_Данные_и_разметка_детекции.ipynb) | [Подавление дублей (NMS)](Lectures/gifs/nms_iou.gif) |
 
 Материалы будут добавляться по ходу курса.
 
@@ -50,7 +51,15 @@ python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-Для примеров из третьей лекции установите PyTorch под свою ОС и устройство. [Официальная инструкция](https://pytorch.org/get-started/locally/)
+Для семинаров с третьей недели установите совместимые версии PyTorch и torchvision по [официальной инструкции](https://pytorch.org/get-started/locally/).
+
+Для семинара 6а нужны также scikit-learn и SciPy, для второй части 7а понадобится Ultralytics.
+
+```bash
+python -m pip install scikit-learn scipy ultralytics
+```
+
+При первом запуске семинары 6а, 7 и 7а скачивают датасеты и веса моделей. Для повторного запуска сохраните папку `data` и кеш PyTorch.
 
 Семинары по калибровке и гомографии при первом запуске скачивают примеры изображений OpenCV.
 
